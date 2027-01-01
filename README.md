@@ -350,18 +350,6 @@ The specific monitoring tools can be integrated based on project requirements.
 - Improved application availability.
 - Scalable and reliable application infrastructure.
 
-## 13. Conclusion
-
-This project demonstrates how to implement a practical DevSecOps pipeline using Jenkins CI/CD.
-
-By integrating GitHub, SonarQube, OWASP Dependency-Check, Trivy, Docker, Docker Hub, and Kubernetes, the project automates the application delivery process while incorporating security checks.
-
-The overall implementation provides a foundation for building secure, reliable, scalable, and automated software delivery workflows.
-
-**Key Takeaway:** Build once, scan continuously, deploy automatically, and monitor continuously.
-
-
-
 
 
 # Getting Started with 2048
@@ -400,3 +388,14 @@ See the section about [deployment](https://facebook.github.io/create-react-app/d
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+
+##  Conclusion
+
+This project demonstrates how to implement a practical DevSecOps pipeline using Jenkins CI/CD.
+
+By integrating GitHub, SonarQube, OWASP Dependency-Check, Trivy, Docker, Docker Hub, and Kubernetes, the project automates the application delivery process while incorporating security checks.
+
+The overall implementation provides a foundation for building secure, reliable, scalable, and automated software delivery workflows.
+
+**Key Takeaway:** Build once, scan continuously, deploy automatically, and monitor continuously.
